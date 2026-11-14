@@ -3,7 +3,7 @@
    si el fetch falla, se ofrece WhatsApp como alternativa. */
 (function () {
   var ENDPOINT = "/api/inscripcion";
-  var WHATSAPP_FALLBACK = "https://wa.me/18095550100"; // TODO: reemplazar con el número real de contacto
+  var WHATSAPP_FALLBACK = "https://wa.me/18295946174";
 
   var sheet = document.getElementById("sheet");
   if (!sheet) return;
