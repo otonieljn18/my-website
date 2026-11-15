@@ -102,7 +102,7 @@ window.SITE = {
         title:  "Conoce a Dios",
         body:   "Todo comienza con una relación. Descubre quién es Dios y lo que tiene para tu vida.",
         cta:    "Empieza aquí",
-        url:    "https://mundodefesd.churchcenter.com/people/forms/226294",
+        url:    "#contacto",
       },
       {
         number: "02",
@@ -118,7 +118,7 @@ window.SITE = {
         title:  "Crece en comunidad",
         body:   "La fe se vive mejor en familia. Conéctate con un grupo y crece junto a otros.",
         cta:    "Únete a un grupo",
-        url:    "https://mundodefesd.churchcenter.com/groups/grupos-conexion",
+        url:    "#contacto",
       },
       {
         number: "04",
@@ -126,7 +126,7 @@ window.SITE = {
         title:  "Haz la diferencia",
         body:   "Fuiste creado con un propósito. Usa tus dones para impactar tu ciudad y el mundo.",
         cta:    "Sirve con nosotros",
-        url:    "https://mundodefesd.churchcenter.com/people/forms/257366",
+        url:    "#contacto",
       },
     ],
   },
@@ -265,7 +265,7 @@ window.SITE = {
       description:"Un tiempo especial para reunir a la familia Mundo de Fe antes de cerrar el año.",
       tag:        "Encuentro Familiar",
       tag_color:  "#8A6428",
-      url:        "https://mundodefesd.churchcenter.com/registrations/events/4011797",
+      url:        "#contacto",
     },
   ],
 
@@ -284,7 +284,7 @@ window.SITE = {
       { icon: "fa-earth-americas", label: "Alcance" },
     ],
     cta_text: "Quiero servir",
-    cta_url:  "https://mundodefesd.churchcenter.com/people/forms/257366",
+    cta_url:  "https://wa.me/18295946174?text=Hola%2C%20me%20gustar%C3%ADa%20servir%20en%20Mundo%20de%20Fe%20Santo%20Domingo.",
   },
 
   // ─────────────────────────────────────────────
@@ -348,7 +348,6 @@ window.SITE = {
     phone:            "+1 829-594-6174",
     email:            "",                // e.g. "info@mundodefesd.com"
     whatsapp_url:     "https://wa.me/18295946174",
-    churchcenter_url: "https://mundodefesd.churchcenter.com",
     facebook_url:     "https://www.facebook.com/MundodefeSD/",
     facebook_handle:  "@MundodefeSD",
     instagram_url:    "https://www.instagram.com/mundodefesd/",
